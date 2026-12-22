@@ -1,0 +1,370 @@
+
+/* =================================
+   NAVIGATION
+================================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: #ffffff;
+    border-bottom: 1px solid #e8edf4;
+}
+
+.navbar h2 {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: #1e293b;
+}
+
+.navbar-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.navbar-links a {
+    color: #64748b;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.navbar-links a:hover {
+    color: #356ae6;
+}
+
+/* =================================
+   LOGIN AND SIGNUP
+================================= */
+
+.auth-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+    padding: 38px;
+    background: #ffffff;
+    border: 1px solid #e8edf4;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+}
+
+.auth-card h1 {
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: -0.7px;
+    text-align: center;
+    color: #1e293b;
+    margin-bottom: 7px;
+}
+
+.auth-card .subtitle {
+    text-align: center;
+    margin-bottom: 28px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* =================================
+   FORM FIELDS
+================================= */
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 7px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    background: #ffffff;
+    border: 1px solid #dce3ed;
+    border-radius: 8px;
+    color: #1e293b;
+    font-size: 14px;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #356ae6;
+    box-shadow: 0 0 0 3px rgba(53, 106, 230, 0.12);
+}
+
+.form-group input::placeholder {
+    color: #a0aabb;
+}
+
+/* =================================
+   BUTTONS
+================================= */
+
+.auth-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 5px;
+    background: #356ae6;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.auth-button:hover {
+    background: #2856c5;
+}
+
+.auth-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.logout-button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background: #ffffff;
+    color: #dc3545;
+    border: 1px solid #dc2626;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.logout-button:hover {
+    background: #fbd4d6;
+    border-color: #dc3545;
+}
+
+/* =================================
+   AUTH FOOTER
+================================= */
+
+.auth-footer {
+    margin-top: 25px;
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.auth-footer a {
+    color: #356ae6;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+/* =================================
+   ERROR AND SUCCESS MESSAGES
+================================= */
+
+.error-message {
+    padding: 12px 14px;
+    margin-bottom: 20px;
+    background: #fff1f2;
+    color: #be123c;
+    border: 1px solid #fecdd3;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.success-message {
+    padding: 12px 14px;
+    margin-bottom: 20px;
+    background: #f0fdf4;
+    color: #15803d;
+    border: 1px solid #bbf7d0;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+/* =================================
+   DASHBOARD
+================================= */
+
+.dashboard-content {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 0 30px;
+}
+
+.dashboard-content h1 {
+    margin-bottom: 10px;
+    color: #1e293b;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+.dashboard-content p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+/* =================================
+   PROFILE
+================================= */
+
+.profile-content {
+    max-width: 680px;
+    margin: 55px auto;
+    padding: 0 25px;
+}
+
+.profile-content h1 {
+    margin-bottom: 8px;
+    color: #1e293b;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+}
+
+.profile-content .subtitle {
+    margin-bottom: 28px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.profile-card {
+    padding: 32px;
+    background: #ffffff;
+    border: 1px solid #e8edf4;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+}
+
+.profile-field {
+    padding: 17px 0;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.profile-field:first-child {
+    padding-top: 0;
+}
+
+.profile-field:last-of-type {
+    border-bottom: none;
+}
+
+.profile-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #64748b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    text-transform: uppercase;
+}
+
+.profile-field p {
+    color: #1e293b;
+    font-size: 15px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 600px) {
+    .navbar {
+        padding: 16px 5%;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .navbar h2 {
+        font-size: 19px;
+    }
+
+    .navbar-links {
+        gap: 18px;
+    }
+
+    .auth-card {
+        padding: 27px 22px;
+    }
+
+    .auth-card h1 {
+        font-size: 24px;
+    }
+
+    .dashboard-content {
+        margin: 40px auto;
+        padding: 0 20px;
+    }
+
+    .dashboard-content h1 {
+        font-size: 26px;
+    }
+
+    .profile-content {
+        margin: 40px auto;
+        padding: 0 18px;
+    }
+
+    .profile-content h1 {
+        font-size: 26px;
+    }
+
+    .profile-card {
+        padding: 23px;
+    }
+}
+
+/* =================================
+   DELETE ACCOUNT BUTTON
+================================= */
+
+.delete-account-button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+
+    background-color: #fff;
+    color: #dc2626;
+
+    border: 1px solid #dc2626;
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.delete-account-button:hover {
+    background-color: #dc2626;
+    color: white;
+}
+
+.delete-account-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
